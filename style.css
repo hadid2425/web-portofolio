@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    text-decoration: none;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 200px;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+.nav {
+    display: flex;
+}
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.nav ul a{
+    color: white;
+}
+#home {
+    padding: 50px 200px;
+    display: flex;
+    justify-content: space-between;
+}
+.home-text {
+    width: 46%;
+}
+#home h1 {
+    font-size: 100px;
+    letter-spacing: -7px;
+    margin: 0;
+}
+#home span {
+    font-size: 25px;
+    color: #757575;
+}
+#home p {
+    font-weight: 300;
+}
+.home-img {
+    width: 46%;
+    margin-top: 80px;
+}
+#project {
+    background-color: #f4f3f3;
+    padding: 90px 200px;
+}
+.project-card {
+    width: 30%;
+    padding: 10px;
+    background-color: white;
+    border-radius: 15px;
+}
+.project-row {
+    display: flex;
+    justify-content: space-between;
+}
+.project-img img {
+    width: 100%;
+    border-radius: 15px;
+}
+.project-card p {
+    margin: 0;
+    font-weight: 300;
+}
+.project-card span {
+    color: #757575; 
+    font-weight: 200;
+}
+footer {
+    padding: 15px 200px;
+    display: flex;
+    justify-content: space-between;
+    color: #757575;
+}
+
+footer ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
